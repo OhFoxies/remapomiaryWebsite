@@ -15,7 +15,7 @@ Asynchroniczne REST API w języku Python służące do obsługi strony interneto
 
 ## Wykorzystane biblioteki (`requirements.txt`)
 
-- **`fastapi` (`~=0.165.0`)** — asynchroniczny framework HTTP + automatyczna dokumentacja Swagger / OpenAPI (`/docs`).
+- **`fastapi` ** — asynchroniczny framework HTTP + automatyczna dokumentacja Swagger / OpenAPI (`/docs`).
 - **`sqlalchemy[asyncio]`** — ORM i zapytania bazodanowe w trybie asynchronicznym (SQLAlchemy 2.x).
 - **`asyncpg`** / **`psycopg[binary]`** — asynchroniczny i synchroniczny (dla migracji) sterownik PostgreSQL.
 - **`alembic`** — bezpieczne migracje struktury bazy danych.
@@ -52,20 +52,3 @@ Asynchroniczne REST API w języku Python służące do obsługi strony interneto
 - **Pobieranie aplikacji APK:** chronione JWT endpointy `GET /app/download/info` oraz `GET /app/download` serwujące plik z `uploads/app/RemaPomiary.apk`.
 
 ---
-
-## Uruchomienie i testy (Windows PowerShell)
-
-1. Uzupełnij plik `.env` (dane PostgreSQL `DATABASE_URL`, klucze `JWT_SECRET_KEY`, dane SMTP `MAIL_*` oraz dane do przelewu `BANK_*`).
-2. Wykonaj migracje bazy danych:
-   ```powershell
-   .\.venv\Scripts\alembic.exe upgrade head
-   ```
-3. Uruchom serwer API:
-   ```powershell
-   .\.venv\Scripts\uvicorn.exe main:app --reload
-   ```
-   Dokumentacja Swagger będzie dostępna pod adresem `http://localhost:8000/docs`.
-4. Uruchom testy:
-   ```powershell
-   .\.venv\Scripts\pytest.exe -v
-   ```
