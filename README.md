@@ -1,7 +1,6 @@
-# RemaPomiary — Portal Internetowy (React)
+# RemaPomiary — Portal Internetowy 
 
-Oficjalna strona internetowa, sklep z licencjami oraz panel klienta i administratora dla aplikacji **RemaPomiary** (aplikacja przeznaczona **wyłącznie na tablety Android**, wspierająca elektryków i osoby wykonujące pomiary w mieszkaniach w dużych blokach).
-
+Oficjalna strona internetowa, sklep z licencjami oraz panel klienta i administratora dla aplikacji **RemaPomiary**. Aplikacji mobilnej do wykonywania pomiarów elektrycznych. 
 ---
 
 ## Funkcjonalności aplikacji
